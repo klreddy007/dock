@@ -1,1 +1,1 @@
-"this my fucking game"
+"do it anyway"
